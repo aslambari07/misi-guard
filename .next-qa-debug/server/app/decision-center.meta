@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/decision-center/layout,_N_T_/decision-center/page,_N_T_/decision-center"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/e3ecb3030766c6c4d80e4fbe52165b695fd5760efa0a679d74fe44dd277832a2/$/decision-center",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/decision-center/page"
+    },
+    "isFallback": false
+  }
+}

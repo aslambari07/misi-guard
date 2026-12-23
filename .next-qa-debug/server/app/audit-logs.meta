@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/audit-logs/layout,_N_T_/audit-logs/page,_N_T_/audit-logs"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/44e468a0f5c0d63c431004b5dd6abf440d05eabb07188323d9b760fc856e22d0/$/audit-logs",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/audit-logs/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+coverage
+.env*
+!.env.example
+data/misi-guard.json
+.superdesign/tmp
+.superpowers

@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/dependency-map/layout,_N_T_/dependency-map/page,_N_T_/dependency-map"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/be886664a91f82954bfd7ca305ecbf635c5769bebe7ecd9e92ece09a721e790e/$/dependency-map",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/dependency-map/page"
+    },
+    "isFallback": false
+  }
+}

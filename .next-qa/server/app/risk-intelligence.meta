@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/risk-intelligence/layout,_N_T_/risk-intelligence/page,_N_T_/risk-intelligence"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9587f1ad66b75b216446ca8182284a5e92b69f3055d7e572ef0ff23ffb9e8e94/$/risk-intelligence",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/risk-intelligence/page"
+    },
+    "isFallback": false
+  }
+}

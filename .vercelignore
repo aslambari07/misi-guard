@@ -1,0 +1,12 @@
+node_modules
+.next
+.next-*
+artifacts
+test-results
+coverage
+tsconfig.tsbuildinfo
+.superpowers
+.superdesign
+docs/superpowers
+data/misi-guard.json
+*.log
